@@ -1,0 +1,3 @@
+s="abcdefghijklmnopqrstuvwxyz"
+ch =input()
+print(s.index(ch)+1)
